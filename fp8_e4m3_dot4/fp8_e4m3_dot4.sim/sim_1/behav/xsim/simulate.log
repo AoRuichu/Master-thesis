@@ -1,0 +1,25 @@
+Time resolution is 1 ps
+
+[TB] Test 1: Simple multiply-add
+
+[TB] out_fp32 = 42100000
+
+[TB] Test 2: Mixed signs
+
+[TB] out_fp32 = 00000000
+
+[TB] Test 2: Mixed signs
+
+[TB] out_fp32 = 3fc00000
+
+[TB] Test 4: Subnormal signs
+
+[TB] out_fp32 = 00000000
+
+[TB] Test 8: Subnormal signs + scale
+
+[TB] out_fp32 = 41000000
+
+[TB] Simulation complete.
+
+$finish called at time : 135 ns : File "C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sim_1/new/tb_fp8_e4m3_dot4.sv" Line 167

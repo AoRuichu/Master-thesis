@@ -1,0 +1,511 @@
+$date
+   Wed Oct 15 23:46:07 2025
+$end
+
+$version
+  2025.1.0
+  $dumpfile ("fp8_dot4_tb.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module tb_fp8_e4m3_dot4 $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$var reg 1 # clr $end
+$var reg 8 $ in_scale_X [7:0] $end
+$var reg 8 % in_scale_W [7:0] $end
+$var reg 32 & out_fp32 [31:0] $end
+$scope module dut $end
+$var wire 1 ' clk $end
+$var wire 1 ( rst $end
+$var wire 1 ) clr $end
+$var wire 8 * in_scale_X [7:0] $end
+$var wire 8 + in_scale_W [7:0] $end
+$var reg 32 & out_fp32 [31:0] $end
+$var reg 9 , scale_sum [8:0] $end
+$var reg 6 - exp_max [5:0] $end
+$var reg 10 . scale_aligned [9:0] $end
+$var reg 16 / sum_all [15:0] $end
+$var reg 16 0 norm_man [15:0] $end
+$var reg 5 1 norm_exp [4:0] $end
+$var reg 1 2 norm_sgn $end
+$var reg 16 3 reg_man [15:0] $end
+$var reg 5 4 reg_exp [4:0] $end
+$var reg 1 5 reg_sgn $end
+$var reg 16 6 acc_man [15:0] $end
+$var reg 5 7 acc_exp [4:0] $end
+$var reg 1 8 acc_sgn $end
+$var reg 23 9 man_fp32 [22:0] $end
+$var reg 8 : exp_fp32 [7:0] $end
+$scope module u_dec $end
+$scope begin extract_component $end
+$scope begin Block10_1 $end
+$var reg 32 ; i [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin normalize_mantissas $end
+$scope begin Block57_3 $end
+$var reg 32 < i [31:0] $end
+$upscope $end
+$upscope $end
+$scope function normalize_mantissa $end
+$upscope $end
+$upscope $end
+$scope module u_mul $end
+$var wire 8 * in_scale_X [7:0] $end
+$var wire 8 + in_scale_W [7:0] $end
+$var reg 9 , scale_sum [8:0] $end
+$scope begin Block16_5 $end
+$var reg 32 = i [31:0] $end
+$upscope $end
+$upscope $end
+$scope module u_norm_mul $end
+$scope begin Block11_7 $end
+$var reg 32 > i [31:0] $end
+$upscope $end
+$upscope $end
+$scope module u_max $end
+$var wire 9 ? scale_sum [8:0] $end
+$var reg 6 - exp_max [5:0] $end
+$var reg 10 . scale_aligned [9:0] $end
+$scope begin Block11_9 $end
+$var reg 32 @ i [31:0] $end
+$upscope $end
+$scope begin Block18_11 $end
+$var reg 32 A i [31:0] $end
+$upscope $end
+$upscope $end
+$scope module u_align $end
+$scope begin Block9_13 $end
+$var reg 32 B i [31:0] $end
+$upscope $end
+$upscope $end
+$scope module u_adder_tree $end
+$var reg 16 / sum_all [15:0] $end
+$var reg 16 C sum_ab [15:0] $end
+$var reg 16 D sum_cd [15:0] $end
+$upscope $end
+$scope module u_norm_acc $end
+$var wire 16 E sum_all [15:0] $end
+$var wire 10 F scale_aligned [9:0] $end
+$var reg 1 2 norm_sgn $end
+$var reg 5 1 norm_exp [4:0] $end
+$var reg 16 0 norm_man [15:0] $end
+$var reg 5 G lzd [4:0] $end
+$scope function leading_zero_detect $end
+$upscope $end
+$upscope $end
+$scope module u_fp32_acc $end
+$var wire 1 ) clr $end
+$var wire 1 H a_sgn $end
+$var wire 5 I a_exp [4:0] $end
+$var wire 16 J a_man [15:0] $end
+$var wire 1 K b_sgn $end
+$var wire 5 L b_exp [4:0] $end
+$var wire 16 M b_man [15:0] $end
+$var reg 1 8 out_sgn $end
+$var reg 5 7 out_exp [4:0] $end
+$var reg 16 6 out_man [15:0] $end
+$var reg 5 N exp_diff [4:0] $end
+$var reg 17 O mant_a_shifted [16:0] $end
+$var reg 17 P mant_b_shifted [16:0] $end
+$var reg 5 Q exp_large [4:0] $end
+$var reg 1 R b_sgn_sel $end
+$var reg 5 S b_exp_sel [4:0] $end
+$var reg 16 T b_man_sel [15:0] $end
+$var reg 18 U mant_sum_signed [17:0] $end
+$var reg 1 V sum_negative $end
+$var reg 17 W mant_norm_abs [16:0] $end
+$var reg 5 X lead_shift [4:0] $end
+$var reg 5 Y exp_adjust [4:0] $end
+$var reg 17 Z mant_abs [16:0] $end
+$scope function leading_one_pos $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin Block96_24 $end
+$var reg 32 [ i [31:0] $end
+$upscope $end
+$scope task apply_inputs $end
+$var reg 8 \ scaleX [7:0] $end
+$var reg 8 ] scaleW [7:0] $end
+$var reg 8 ^ X0 [7:0] $end
+$var reg 8 _ X1 [7:0] $end
+$var reg 8 ` X2 [7:0] $end
+$var reg 8 a X3 [7:0] $end
+$var reg 8 b W0 [7:0] $end
+$var reg 8 c W1 [7:0] $end
+$var reg 8 d W2 [7:0] $end
+$var reg 8 e W3 [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+0!
+1"
+1#
+b0 $
+b0 %
+bx00000000 &
+0'
+1(
+1)
+b0 *
+b0 +
+b0 ,
+b0 -
+b0 .
+b0 /
+b0 0
+b0 1
+02
+bx 3
+bx 4
+x5
+b0 6
+b0 7
+08
+bx00000000 9
+bx :
+b100 ;
+b100 <
+b100 =
+b100 >
+b0 ?
+b100 @
+b100 A
+b100 B
+b0 C
+b0 D
+b0 E
+b0 F
+b10000 G
+0H
+b0 I
+b0 J
+xK
+bx L
+bx M
+bx N
+b0 O
+b0 P
+b0 Q
+0R
+b0 S
+b0 T
+b0 U
+0V
+b0 W
+b0 X
+b1 Y
+b0 Z
+b100 [
+bx \
+bx ]
+bx ^
+bx _
+bx `
+bx a
+bx b
+bx c
+bx d
+bx e
+$end
+
+#5000
+1!
+b0 &
+1'
+b0 3
+b0 4
+05
+b0 9
+b0 :
+0K
+b0 L
+b0 M
+b0 N
+
+#10000
+0!
+0'
+
+#15000
+1!
+0"
+1'
+0(
+b11 -
+b11 .
+b100100000000000 /
+b1001000000000000 0
+b101 1
+b1001000000000000 6
+b101 7
+b100 ;
+b100 <
+b100 =
+b100 >
+b100 @
+b100 A
+b100 B
+b10010000000000 C
+b10010000000000 D
+b100100000000000 E
+b11 F
+b1 G
+b101 I
+b1001000000000000 J
+b101 N
+b1001000000000000 O
+b101 Q
+b1001000000000000 U
+b10010000000000000 W
+b1 X
+b0 Y
+b1001000000000000 Z
+b0 \
+b0 ]
+b1000100 ^
+b1000100 _
+b1000100 `
+b1000100 a
+b1000100 b
+b1000100 c
+b1000100 d
+b1000100 e
+
+#20000
+0!
+0'
+
+#25000
+1!
+b1000010000100000000000000000000 &
+1'
+b1001000000000000 3
+b101 4
+b100000000000000000000 9
+b10000100 :
+b101 L
+b1001000000000000 M
+b0 N
+
+#30000
+0!
+0'
+
+#35000
+1!
+1'
+b0 /
+b0 0
+b0 1
+b0 6
+b0 7
+b100 ;
+b100 <
+b100 =
+b100 >
+b100 B
+b0 C
+b0 D
+b0 E
+b10000 G
+b0 I
+b0 J
+b11011 N
+b0 O
+b0 Q
+b0 U
+b0 W
+b0 X
+b1 Y
+b0 Z
+b11000100 _
+b11000100 a
+b11000100 d
+b11000100 e
+
+#40000
+0!
+0'
+
+#45000
+1!
+b0 &
+1'
+b0 3
+b0 4
+b0 9
+b0 :
+b0 L
+b0 M
+b0 N
+
+#50000
+0!
+0'
+
+#55000
+1!
+1'
+b1100000000 /
+b1100000000000000 0
+b1100000000000000 6
+b100 ;
+b100 <
+b100 =
+b100 >
+b100 B
+b1100000000 C
+b1100000000 E
+b110 G
+b1100000000000000 J
+b1100000000000000 O
+b1100000000000000 U
+b11000000000000000 W
+b1 X
+b0 Y
+b1100000000000000 Z
+b1000110 ^
+
+#60000
+0!
+0'
+
+#65000
+1!
+b111111110000000000000000000000 &
+1'
+b1100000000000000 3
+b10000000000000000000000 9
+b1111111 :
+b1100000000000000 M
+
+#70000
+0!
+0'
+
+#75000
+1!
+1'
+b101110 -
+b101110 .
+b100000000000000 /
+b1000000000000000 0
+b10000 1
+b0 6
+b100 ;
+b100 <
+b100 =
+b100 >
+b100 @
+b100 A
+b100 B
+b10000000000000 C
+b10000000000000 D
+b100000000000000 E
+b101110 F
+b1 G
+b10000 I
+b1000000000000000 J
+b10000 N
+b0 O
+b0 U
+b0 W
+b0 X
+b1 Y
+b0 Z
+b1 ^
+b1 _
+b1 `
+b1 a
+b1 b
+b1 c
+b1 d
+b1 e
+
+#80000
+0!
+0'
+
+#85000
+1!
+b0 &
+1'
+b0 3
+b0 9
+b0 :
+b0 M
+
+#90000
+0!
+0'
+
+#95000
+1!
+b10000 $
+b11 %
+1'
+b10000 *
+b11 +
+b10011 ,
+b1000001 .
+b11 1
+b1000000000000000 6
+b11 7
+b10011 ?
+b100 A
+b1000001 F
+b11 I
+b11 N
+b1000000000000000 O
+b11 Q
+b1000000000000000 U
+b10000000000000000 W
+b1 X
+b0 Y
+b1000000000000000 Z
+b10000 \
+b11 ]
+
+#100000
+0!
+0'
+
+#105000
+1!
+b1000001000000000000000000000000 &
+1'
+b1000000000000000 3
+b11 4
+b10000010 :
+b11 L
+b1000000000000000 M
+b0 N
+
+#110000
+0!
+0'
+
+#115000
+1!
+1'
+
+#120000
+0!
+0'
+
+#125000
+1!
+1'
+
+#130000
+0!
+0'

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/snax_cluster" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/snax_cluster/hw/chisel_acc/subprojects/chisel-float" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/snax_cluster/sw/deps/printf" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/snax_cluster/sw/deps/riscv-opcodes" vcs="Git" />
+  </component>
+</project>
