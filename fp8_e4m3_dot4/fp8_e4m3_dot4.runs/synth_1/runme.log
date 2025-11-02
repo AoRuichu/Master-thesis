@@ -8,12 +8,12 @@
   **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
   **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
   **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-  **** Start of session at: Wed Oct 15 20:58:23 2025
+  **** Start of session at: Thu Oct 16 18:40:49 2025
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source fp8_e4m3_dot4.tcl -notrace
-create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 492.383 ; gain = 211.840
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 491.918 ; gain = 213.352
 Command: read_checkpoint -auto_incremental -incremental C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/utils_1/imports/synth_1/fp8_e4m3_dot4.dcp
 INFO: [Vivado 12-5825] Read reference checkpoint from C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/utils_1/imports/synth_1/fp8_e4m3_dot4.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
@@ -21,15 +21,18 @@ Command: synth_design -top fp8_e4m3_dot4 -part xc7vx485tffg1157-1 -flatten_hiera
 Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7vx485t'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7vx485t'
-INFO: [Common 17-86] Your Synthesis license expires in 20 day(s)
+INFO: [Common 17-86] Your Synthesis license expires in 19 day(s)
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 16988
+INFO: [Synth 8-7075] Helper process launched with PID 8772
 ---------------------------------------------------------------------------------
-Starting Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1000.203 ; gain = 492.324
+Starting Synthesize : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 999.281 ; gain = 495.402
 ---------------------------------------------------------------------------------
+WARNING: [Synth 8-11121] redeclaration of ANSI port 'norm_man' is not allowed [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage7_normalize_accum.sv:21]
+WARNING: [Synth 8-11121] redeclaration of ANSI port 'norm_exp' is not allowed [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage7_normalize_accum.sv:22]
+WARNING: [Synth 8-11121] redeclaration of ANSI port 'norm_sgn' is not allowed [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage7_normalize_accum.sv:23]
 INFO: [Synth 8-6157] synthesizing module 'fp8_e4m3_dot4' [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/fp8_e4m3_dot4.sv:3]
 INFO: [Synth 8-6157] synthesizing module 'stage1_decompose' [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage1_decompose.sv:2]
 INFO: [Synth 8-6155] done synthesizing module 'stage1_decompose' (0#1) [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage1_decompose.sv:2]
@@ -45,7 +48,17 @@ INFO: [Synth 8-6157] synthesizing module 'stage6_adder_tree' [C:/master_thesis/f
 INFO: [Synth 8-6155] done synthesizing module 'stage6_adder_tree' (0#1) [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage6_adder_tree.sv:1]
 INFO: [Synth 8-6157] synthesizing module 'stage7_normalize_accum' [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage7_normalize_accum.sv:1]
 INFO: [Synth 8-6155] done synthesizing module 'stage7_normalize_accum' (0#1) [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage7_normalize_accum.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'stage8_fp32_accumulator' [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage8_fp32_accumulation.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'stage8_fp32_accumulator' (0#1) [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage8_fp32_accumulation.sv:1]
 INFO: [Synth 8-6155] done synthesizing module 'fp8_e4m3_dot4' (0#1) [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/fp8_e4m3_dot4.sv:3]
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[7] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[6] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[5] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[4] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[3] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[2] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[1] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[0] driven by constant 0
 WARNING: [Synth 8-7129] Port scale_aligned[9] in module stage7_normalize_accum is either unconnected or has no load
 WARNING: [Synth 8-7129] Port scale_aligned[8] in module stage7_normalize_accum is either unconnected or has no load
 WARNING: [Synth 8-7129] Port scale_aligned[7] in module stage7_normalize_accum is either unconnected or has no load
@@ -139,13 +152,11 @@ WARNING: [Synth 8-7129] Port W[3][zero] in module stage2_multiply is either unco
 WARNING: [Synth 8-7129] Port W[2][zero] in module stage2_multiply is either unconnected or has no load
 WARNING: [Synth 8-7129] Port W[1][zero] in module stage2_multiply is either unconnected or has no load
 WARNING: [Synth 8-7129] Port W[0][zero] in module stage2_multiply is either unconnected or has no load
-WARNING: [Synth 8-7129] Port clk in module fp8_e4m3_dot4 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port rst in module fp8_e4m3_dot4 is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished Synthesize : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1110.746 ; gain = 602.867
+Finished Synthesize : Time (s): cpu = 00:00:09 ; elapsed = 00:00:12 . Memory (MB): peak = 1110.000 ; gain = 606.121
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1110.746 ; gain = 602.867
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 1110.000 ; gain = 606.121
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
@@ -153,10 +164,10 @@ Start Loading Part and Timing Information
 Loading part: xc7vx485tffg1157-1
 ---------------------------------------------------------------------------------
 INFO: [Device 21-403] Loading part xc7vx485tffg1157-1
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1110.746 ; gain = 602.867
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 1110.000 ; gain = 606.121
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:12 . Memory (MB): peak = 1110.746 ; gain = 602.867
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:14 . Memory (MB): peak = 1110.000 ; gain = 606.121
 ---------------------------------------------------------------------------------
 No constraint files found.
 ---------------------------------------------------------------------------------
@@ -164,25 +175,30 @@ Start RTL Component Statistics
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
 +---Adders : 
+	   3 Input   18 Bit       Adders := 1     
+	   2 Input   17 Bit       Adders := 1     
 	   2 Input   16 Bit       Adders := 5     
 	   4 Input   16 Bit       Adders := 1     
-	   2 Input   15 Bit       Adders := 1     
 	   2 Input   10 Bit       Adders := 1     
 	   2 Input    9 Bit       Adders := 1     
 	   2 Input    8 Bit       Adders := 1     
 	   2 Input    6 Bit       Adders := 8     
-	   3 Input    5 Bit       Adders := 13    
+	   3 Input    5 Bit       Adders := 15    
 	   2 Input    5 Bit       Adders := 8     
 +---XORs : 
 	   2 Input      1 Bit         XORs := 4     
++---Registers : 
+	               16 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
 +---Muxes : 
 	   2 Input   21 Bit        Muxes := 1     
 	   2 Input   20 Bit        Muxes := 1     
 	   2 Input   19 Bit        Muxes := 1     
-	   2 Input   18 Bit        Muxes := 1     
-	   2 Input   17 Bit        Muxes := 1     
-	   2 Input   16 Bit        Muxes := 6     
-	   2 Input   15 Bit        Muxes := 2     
+	   2 Input   18 Bit        Muxes := 2     
+	   2 Input   17 Bit        Muxes := 2     
+	   2 Input   16 Bit        Muxes := 10    
+	   2 Input   15 Bit        Muxes := 1     
 	   2 Input   14 Bit        Muxes := 1     
 	   2 Input   13 Bit        Muxes := 1     
 	   2 Input   12 Bit        Muxes := 1     
@@ -192,7 +208,7 @@ Detailed RTL Component Info :
 	   2 Input    8 Bit        Muxes := 10    
 	   2 Input    7 Bit        Muxes := 1     
 	   2 Input    6 Bit        Muxes := 9     
-	   2 Input    5 Bit        Muxes := 9     
+	   2 Input    5 Bit        Muxes := 12    
 	   2 Input    4 Bit        Muxes := 8     
 	   5 Input    2 Bit        Muxes := 8     
 ---------------------------------------------------------------------------------
@@ -212,27 +228,37 @@ No constraint files found.
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[7] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[6] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[5] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[4] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[3] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[2] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[1] driven by constant 0
+WARNING: [Synth 8-3917] design fp8_e4m3_dot4 has port out_fp32[0] driven by constant 0
 WARNING: [Synth 8-7129] Port scale_aligned[9] in module stage7_normalize_accum is either unconnected or has no load
 WARNING: [Synth 8-7129] Port scale_aligned[8] in module stage7_normalize_accum is either unconnected or has no load
 WARNING: [Synth 8-7129] Port scale_aligned[7] in module stage7_normalize_accum is either unconnected or has no load
 WARNING: [Synth 8-7129] Port scale_aligned[6] in module stage7_normalize_accum is either unconnected or has no load
 WARNING: [Synth 8-7129] Port scale_aligned[5] in module stage7_normalize_accum is either unconnected or has no load
+WARNING: [Synth 8-7129] Port X[3][sgn] in module stage3_normalize_mul is either unconnected or has no load
+WARNING: [Synth 8-7129] Port X[3][exp][4] in module stage3_normalize_mul is either unconnected or has no load
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:28 . Memory (MB): peak = 1630.215 ; gain = 1122.336
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:26 ; elapsed = 00:00:50 . Memory (MB): peak = 1654.656 ; gain = 1150.777
 ---------------------------------------------------------------------------------
 No constraint files found.
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:29 . Memory (MB): peak = 1637.219 ; gain = 1129.340
+Finished Timing Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:50 . Memory (MB): peak = 1663.516 ; gain = 1159.637
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:22 ; elapsed = 00:00:29 . Memory (MB): peak = 1637.219 ; gain = 1129.340
+Finished Technology Mapping : Time (s): cpu = 00:00:27 ; elapsed = 00:00:50 . Memory (MB): peak = 1663.516 ; gain = 1159.637
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -244,13 +270,13 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:27 ; elapsed = 00:00:36 . Memory (MB): peak = 1826.617 ; gain = 1318.738
+Finished IO Insertion : Time (s): cpu = 00:00:33 ; elapsed = 00:00:58 . Memory (MB): peak = 1827.836 ; gain = 1323.957
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:27 ; elapsed = 00:00:36 . Memory (MB): peak = 1826.617 ; gain = 1318.738
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:33 ; elapsed = 00:00:58 . Memory (MB): peak = 1827.836 ; gain = 1323.957
 ---------------------------------------------------------------------------------
 CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin X[3][man][3] with 1st driver pin 'u_dec/X[3][man][3]_INST_0/O' [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage1_decompose.sv:13]
 CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin X[3][man][3] with 2nd driver pin 'u_dec/X[3][man][3]_INST_1/O' [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage1_decompose.sv:13]
@@ -364,7 +390,7 @@ Report Check Netlist:
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:27 ; elapsed = 00:00:36 . Memory (MB): peak = 1826.617 ; gain = 1318.738
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:33 ; elapsed = 00:00:58 . Memory (MB): peak = 1827.836 ; gain = 1323.957
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -380,53 +406,56 @@ Report Cell Usage:
 +------+-------+------+
 |      |Cell   |Count |
 +------+-------+------+
-|1     |CARRY4 |    42|
-|2     |LUT1   |    38|
-|3     |LUT2   |    99|
-|4     |LUT3   |    76|
-|5     |LUT4   |   136|
-|6     |LUT5   |   171|
-|7     |LUT6   |   220|
-|8     |IBUF   |    80|
-|9     |OBUF   |    32|
+|1     |BUFG   |     1|
+|2     |CARRY4 |    47|
+|3     |LUT1   |    43|
+|4     |LUT2   |   106|
+|5     |LUT3   |   101|
+|6     |LUT4   |   163|
+|7     |LUT5   |   195|
+|8     |LUT6   |   338|
+|9     |FDRE   |    22|
+|10    |IBUF   |    83|
+|11    |OBUF   |    32|
 +------+-------+------+
 
 Report Instance Areas: 
-+------+---------------+-----------------------+------+
-|      |Instance       |Module                 |Cells |
-+------+---------------+-----------------------+------+
-|1     |top            |                       |   894|
-|2     |  u_dec        |stage1_decompose       |   136|
-|3     |  u_mul        |stage2_multiply        |   127|
-|4     |  u_norm_mul   |stage3_normalize_mul   |    64|
-|5     |  u_max        |stage4_max_reduce      |    56|
-|6     |  u_align      |stage5_align           |   200|
-|7     |  u_adder_tree |stage6_adder_tree      |    49|
-|8     |  u_accum      |stage7_normalize_accum |   150|
-+------+---------------+-----------------------+------+
++------+---------------+------------------------+------+
+|      |Instance       |Module                  |Cells |
++------+---------------+------------------------+------+
+|1     |top            |                        |  1131|
+|2     |  u_dec        |stage1_decompose        |   136|
+|3     |  u_mul        |stage2_multiply         |   127|
+|4     |  u_norm_mul   |stage3_normalize_mul    |    64|
+|5     |  u_max        |stage4_max_reduce       |    56|
+|6     |  u_align      |stage5_align            |   200|
+|7     |  u_adder_tree |stage6_adder_tree       |    49|
+|8     |  u_norm_acc   |stage7_normalize_accum  |   100|
+|9     |  u_fp32_acc   |stage8_fp32_accumulator |   246|
++------+---------------+------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:27 ; elapsed = 00:00:36 . Memory (MB): peak = 1826.617 ; gain = 1318.738
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:33 ; elapsed = 00:00:58 . Memory (MB): peak = 1827.836 ; gain = 1323.957
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 144 critical warnings and 191 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:27 ; elapsed = 00:00:36 . Memory (MB): peak = 1826.617 ; gain = 1318.738
-Synthesis Optimization Complete : Time (s): cpu = 00:00:27 ; elapsed = 00:00:36 . Memory (MB): peak = 1826.617 ; gain = 1318.738
+Synthesis finished with 0 errors, 144 critical warnings and 206 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:33 ; elapsed = 00:00:58 . Memory (MB): peak = 1827.836 ; gain = 1323.957
+Synthesis Optimization Complete : Time (s): cpu = 00:00:33 ; elapsed = 00:00:58 . Memory (MB): peak = 1827.836 ; gain = 1323.957
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 1838.648 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 42 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 1839.848 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 47 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1968.098 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1967.156 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Synth Design complete | Checksum: ab00185b
+Synth Design complete | Checksum: 96efc3c4
 INFO: [Common 17-83] Releasing license: Synthesis
-35 Infos, 101 Warnings, 100 Critical Warnings and 0 Errors encountered.
+37 Infos, 120 Warnings, 100 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:32 ; elapsed = 00:00:44 . Memory (MB): peak = 1968.098 ; gain = 1469.254
+synth_design: Time (s): cpu = 00:00:38 ; elapsed = 00:01:06 . Memory (MB): peak = 1967.156 ; gain = 1470.309
 INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1968.098 ; gain = 0.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1967.156 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.runs/synth_1/fp8_e4m3_dot4.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file fp8_e4m3_dot4_utilization_synth.rpt -pb fp8_e4m3_dot4_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Wed Oct 15 20:59:20 2025...
+INFO: [Common 17-206] Exiting Vivado at Thu Oct 16 18:42:17 2025...

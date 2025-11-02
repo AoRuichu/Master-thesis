@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7vx485tffg1157-1" LaunchTime="1760554699" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/fp8_e4m3_dot4.dcp">
-  <File Type="PA-TCL" Name="fp8_e4m3_dot4.tcl"/>
+<GenRun Id="synth_1" LaunchPart="xc7vx485tffg1157-1" LaunchTime="1760632845" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/fp8_e4m3_dot4.dcp">
   <File Type="REPORTS-TCL" Name="fp8_e4m3_dot4_reports.tcl"/>
-  <File Type="RDS-RDS" Name="fp8_e4m3_dot4.vds"/>
-  <File Type="RDS-PROPCONSTRS" Name="fp8_e4m3_dot4_drc_synth.rpt"/>
   <File Type="RDS-UTIL" Name="fp8_e4m3_dot4_utilization_synth.rpt"/>
   <File Type="RDS-UTIL-PB" Name="fp8_e4m3_dot4_utilization_synth.pb"/>
+  <File Type="PA-TCL" Name="fp8_e4m3_dot4.tcl"/>
+  <File Type="RDS-RDS" Name="fp8_e4m3_dot4.vds"/>
   <File Type="RDS-DCP" Name="fp8_e4m3_dot4.dcp"/>
-  <File Type="VDS-TIMINGSUMMARY" Name="fp8_e4m3_dot4_timing_summary_synth.rpt"/>
-  <File Type="VDS-TIMING-PB" Name="fp8_e4m3_dot4_timing_summary_synth.pb"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/new/fp8_e4m3_pkg.sv">
@@ -67,6 +64,13 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
+    <File Path="$PSRCDIR/sources_1/new/stage8_fp32_accumulation.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
     <File Path="$PSRCDIR/sources_1/new/fp8_e4m3_dot4.sv">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
@@ -110,9 +114,7 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-      <Desc>Vivado Synthesis Defaults</Desc>
-    </StratHandle>
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
     <Step Id="synth_design">
       <Option Id="FlattenHierarchy">1</Option>
     </Step>

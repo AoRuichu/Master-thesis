@@ -12,13 +12,14 @@ module stage3_normalize_mul (
             if (X[i].zero || W[i].zero) begin
                 man_prod_norm[i] = 8'h00;
                 exp_sum_norm[i]  = 6'h0;
-            end else if (man_prod[i][7]) begin
+            end else if (man_prod[i][7]) begin //10.0000
                 man_prod_norm[i] = man_prod[i];
                 exp_sum_norm[i]  = exp_sum[i] + 1;
-            end else begin
+            end else begin  //1.？？？
                 man_prod_norm[i] = man_prod[i] << 1;
                 exp_sum_norm[i]  = exp_sum[i];
             end
+            // else 0.??? (LZD)
         end
     end
 endmodule

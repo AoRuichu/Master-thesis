@@ -3,8 +3,8 @@
 # SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
 # IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
 # SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-# Start of session at: Wed Oct 15 20:58:23 2025
-# Process ID         : 35984
+# Start of session at: Thu Oct 16 18:40:49 2025
+# Process ID         : 9384
 # Current directory  : C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.runs/synth_1
 # Command line       : vivado.exe -log fp8_e4m3_dot4.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fp8_e4m3_dot4.tcl
 # Log file           : C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.runs/synth_1/fp8_e4m3_dot4.vds
@@ -19,6 +19,6 @@
 # Host memory        : 34095 MB
 # Swap memory        : 2147 MB
 # Total Virtual      : 36242 MB
-# Available Virtual  : 13603 MB
+# Available Virtual  : 7577 MB
 #-----------------------------------------------------------
 source fp8_e4m3_dot4.tcl -notrace

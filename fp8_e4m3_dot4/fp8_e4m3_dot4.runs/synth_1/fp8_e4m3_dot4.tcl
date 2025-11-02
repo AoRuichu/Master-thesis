@@ -80,6 +80,7 @@ read_verilog -library xil_defaultlib -sv {
   C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage5_align.sv
   C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage6_adder_tree.sv
   C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage7_normalize_accum.sv
+  C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/stage8_fp32_accumulation.sv
   C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sources_1/new/fp8_e4m3_dot4.sv
 }
 OPTRACE "Adding files" END { }

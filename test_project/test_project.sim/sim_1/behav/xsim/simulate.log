@@ -1,0 +1,13 @@
+Time resolution is 1 ps
+
+--- Packed vs Unpacked Comparison ---
+Index 0 : operands_a_i[0] = 10100000
+Index 1 : operands_a_i[1] = 10100001
+Index 2 : operands_a_i[2] = 10100010
+Index 3 : operands_a_i[3] = 10100011
+
+operand_a_packed (flat bits): 10100011101000101010000110100000
+
+operand_a_packed[0]: 10100000
+
+operand_a_packed[0]: 0

@@ -1,7 +1,7 @@
 import fp8_e4m3_pkg::*;
 (* keep_hierarchy = "yes" *)
 module stage1_decompose (
-    input  logic [7:0] in_X [3:0],
+    input  logic [7:0] in_X [3:0], 
     input  logic [7:0] in_W [3:0],
     output fp8_e4m3_t  X [3:0],
     output fp8_e4m3_t  W [3:0]

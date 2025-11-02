@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sim_1/new/simple_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module simple_tb
+ERROR: [VRFC 10-800] illegal concatenation of unpacked value [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sim_1/new/simple_tb.sv:45]
+ERROR: [VRFC 10-8530] module 'simple_tb' is ignored due to previous errors [C:/master_thesis/fp8_e4m3_dot4/fp8_e4m3_dot4.srcs/sim_1/new/simple_tb.sv:23]

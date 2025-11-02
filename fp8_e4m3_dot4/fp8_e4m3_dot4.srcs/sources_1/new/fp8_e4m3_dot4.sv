@@ -58,6 +58,7 @@ module fp8_e4m3_dot4 (
     logic [15:0] acc_man;
     logic signed [4:0] acc_exp;
     logic acc_sgn;
+    //stage 8
     stage8_fp32_accumulator u_fp32_acc (.clr(clr), .a_sgn(norm_sgn), .a_exp(norm_exp), .a_man(norm_man), .b_sgn(reg_sgn), .b_exp(reg_exp), .b_man(reg_man), .out_sgn(acc_sgn), .out_exp(acc_exp), .out_man(acc_man));
 
 
